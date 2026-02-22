@@ -6,7 +6,9 @@ I'm passionate about **C++**, **Python**, and **Full-Stack Web Development** (Re
 - 🔭 I’m currently working on **Full-Stack projects** using React and Node.js  
 - 🌱 I’m learning advanced **C++** concepts and **Python**  
 - 💬 Ask me about coding, projects, or web development  
-- 📫 How to reach me: sammaemad@gmail.com  
+- 📫 How to reach me:  
+  - Email: sammaemad@gmail.com  
+  - LinkedIn: [linkedin.com/in/sama-emad](https://www.linkedin.com/in/sama-emad-)  
 - ⚡ Fun fact: I love solving coding challenges and experimenting with new tech  
 
 **Languages and Tools:**  
